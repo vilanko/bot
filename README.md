@@ -1,0 +1,2 @@
+# bot
+Telegram Prediction Bot
